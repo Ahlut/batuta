@@ -33,6 +33,9 @@ implicit design system.
 - Forms validate on the client AND rely on backend constraints
 - Small, focused components — extract when one grows too much
 - Basic accessibility: labels, roles, focus management
+- Before declaring a UI change done, run `docs/ux-checklist.md` (full
+  list for LOGIC/FEATURE, quick pass for DISPLAY) — screenshots at
+  360/768/1280 in both themes included
 
 ## File structure
 
