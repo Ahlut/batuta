@@ -145,6 +145,9 @@ before any push, regardless of everything else.
     the commit - run the app (`{{DEV_CMD}}`) and walk the changed flow.
     Unit tests do not replace this step. Deliberately light scope: only
     the changed flow, not full regression.
+    Run `docs/ux-checklist.md` (full list for LOGIC/FEATURE, quick pass
+    for DISPLAY): screenshots at 360/768/1280 in both themes are part of
+    the proof, not a nicety.
     ("Local test: yes/no" in the TIER preamble now means exactly this.)
 7. If tier SECURITY, DATA-MIGRATION, SCHEMA or FEATURE -> run Security
    (see mechanism below)

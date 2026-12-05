@@ -38,6 +38,9 @@ A set of files to drop into a new project:
   tier-gate hook.
 - **`docs/token-costs.md`** — containment rules for agent fan-out cost
   (stack-agnostic, copied as-is).
+- **`docs/ux-checklist.md`** — the interface equivalent of the tier
+  table: what a UI change must prove before it is called done, and what
+  is automated (screenshots, axe) versus judgement.
 - **`ADOPTION.md`** — the checklist of per-project decisions.
 - **`.claude-plugin/`** — plugin manifest: this repo installs directly
   into Claude Code (see "How to adopt").
